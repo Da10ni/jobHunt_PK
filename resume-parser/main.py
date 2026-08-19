@@ -12,6 +12,8 @@ import fitz  # pymupdf
 from docx import Document
 from fastapi import FastAPI, File, Header, HTTPException, UploadFile
 
+import utils.transport
+import utils.session
 app = FastAPI(title="JobHunt PK Resume Parser")
 
 INTERNAL_SECRET = os.environ.get("INTERNAL_SECRET", "")
